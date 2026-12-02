@@ -1,0 +1,2160 @@
+status: exited
+stdout file: /figaro/tool-output/bash/1/stdout (58297 bytes)
+stderr file: /figaro/tool-output/bash/1/stderr (0 bytes)
+exit code: 0
+
+OUTPUT TRUNCATED: the head-and-tail previews below are INCOMPLETE; the middle is omitted. Complete output is saved at the stdout/stderr paths above. If your task depends on omitted content, you MUST use `read` on the relevant file and follow its continuation offsets through the required content before generating or changing code. Do not guess or infer omitted content from the preview. Reading with bash again can truncate again.
+
+--- stdout (head + tail; full output in file above) ---
+.icon-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 6px;
+  color: #64748b;
+  flex-shrink: 0;
+}
+.icon-button:hover {
+  color: #0f172a;
+  background: #f1f5f9;
+}
+.notification-button {
+  position: relative;
+}
+.notification-button i {
+  position: absolute;
+  top: 3px;
+  right: 5px;
+  width: 5px;
+  height: 5px;
+  background: #f59e0b;
+  border: 1px solid white;
+  border-radius: 50%;
+}
+.header-avatar {
+  width: 31px;
+  height: 31px;
+  color: #526b61;
+  background: #e8f1eb;
+  border: 2px solid #fff;
+  outline: 1px solid #dbe7df;
+  font-size: 10px;
+}
+.notifications-wrap {
+  position: relative;
+}
+.notification-popover {
+  position: absolute;
+  top: 43px;
+  right: -35px;
+  width: 300px;
+  padding: 20px;
+  border: 1px solid var(--color-line);
+  border-radius: 12px;
+  box-shadow: 0 15px 40px #0f172a1a;
+  background: white;
+  z-index: 20;
+}
+.notification-popover strong {
+  font-size: 13px;
+}
+.notification-popover p {
+  color: #64748b;
+  font-size: 11px;
+  margin: 16px 0;
+}
+.notification-popover .small-dot {
+  color: #059669;
+  margin-right: 7px;
+  width: 5px;
+  height: 5px;
+}
+main {
+  max-width: 1660px;
+  margin: 0 auto;
+  padding: 26px 34px 0;
+}
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  color: #94a3b8;
+  font-size: 10px;
+  margin-bottom: 27px;
+}
+.breadcrumb > span:nth-child(2) {
+  color: #cbd5e1;
+}
+.breadcrumb strong {
+  color: #475569;
+  font-weight: 500;
+}
+.page-heading {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: center;
+  margin-bottom: 27px;
+}
+.eyebrow {
+  font-size: 8px;
+  letter-spacing: 1.65px;
+  font-weight: 650;
+  color: #059669;
+  margin-bottom: 7px;
+}
+h1 {
+  font-size: 28px;
+  letter-spacing: -1.05px;
+  line-height: 1.3;
+  font-weight: 650;
+}
+.page-heading p {
+  color: #7a879a;
+  font-size: 10.5px;
+  margin-top: 8px;
+}
+.heading-actions {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding-top: 13px;
+  flex-shrink: 0;
+}
+.button {
+  min-height: 36px;
+  padding: 0 13px;
+  border-radius: 7px;
+  display: inline-flex;
+  gap: 7px;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+  font-weight: 550;
+  white-space: nowrap;
+  border: 1px solid transparent;
+}
+.button-primary {
+  color: white;
+  background: #059669;
+  border-color: #059669;
+  box-shadow: 0 2px 3px #05966912;
+}
+.button-primary:hover {
+  background: #047857;
+}
+.button-white {
+  background: white;
+  border-color: #dce3eb;
+  color: #475569;
+  box-shadow: 0 1px 2px #0f172a03;
+}
+.button-white:hover {
+  background: #f8fafc;
+  border-color: #cbd5e1;
+}
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 17px;
+  margin-bottom: 22px;
+}
+.stat-card {
+  position: relative;
+  padding: 18px 19px 16px;
+  border: 1px solid var(--color-line);
+  border-radius: 11px;
+  background: white;
+  box-shadow: 0 2px 3px #0f172a02;
+}
+.stat-card-link {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  border-radius: inherit;
+  z-index: 1;
+}
+.stat-card-action {
+  transition:
+    border-color 0.18s,
+    box-shadow 0.18s;
+}
+.stat-card-action:hover {
+  border-color: #7dd3fc;
+  box-shadow: 0 3px 12px #0284c710;
+}
+.stat-card-action:focus-within {
+  border-color: #0284c7;
+}
+.stat-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 10px;
+  color: #64748b;
+  font-weight: 500;
+  gap: 6px;
+}
+.stat-icon {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+}
+.mint {
+  background: #ecfdf5;
+  color: #059669;
+}
+.amber {
+  background: #fffbeb;
+  color: #d97706;
+}
+.rose {
+  background: #fff1f2;
+  color: #e11d48;
+}
+.blue {
+  background: #eff8ff;
+  color: #0284c7;
+}
+.purple {
+  background: #f4f1ff;
+  color: #8b6ccd;
+}
+.orange {
+  background: #fff5ec;
+  color: #d28c50;
+}
+.stat-value {
+  font-size: 29px;
+  font-weight: 600;
+  letter-spacing: -1.1px;
+  margin: 7px 0 13px;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+.stat-foot {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 8.5px;
+  color: #94a3b8;
+  white-space: nowrap;
+  min-height: 15px;
+}
+.stat-foot > svg {
+  margin-left: auto;
+  color: #b89554;
+}
+.positive {
+  color: #059669;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-weight: 500;
+}
+.amber-text {
+  color: #c58720;
+}
+.rose-text {
+  color: #e11d48;
+}
+.sky-text {
+  color: #0284c7;
+}
+.separator-dot {
+  color: #cbd5e1;
+  margin: 0 1px;
+}
+.mini-dot {
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: #cbd5e1;
+  margin: 0 3px;
+}
+.expiry-banner {
+  border: 1px solid #f1e3be;
+  background: #fffcf4;
+  padding: 13px 17px;
+  border-radius: 9px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+.banner-icon {
+  color: #c58b25;
+  background: #fef5db;
+  width: 32px;
+  height: 32px;
+  border-radius: 7px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.expiry-banner strong {
+  color: #7d5c26;
+  font-size: 10px;
+  font-weight: 550;
+}
+.expiry-banner p {
+  color: #a18a65;
+  font-size: 9px;
+  margin-top: 4px;
+}
+.expiry-banner button {
+  margin-left: auto;
+  color: #94702b;
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  font-size: 9px;
+  font-weight: 550;
+  white-space: nowrap;
+}
+.expiry-banner button:hover {
+  color: #d97706;
+}
+.inventory-panel,
+.panel {
+  background: white;
+  border: 1px solid var(--color-line);
+  border-radius: 11px;
+  box-shadow: 0 2px 3px #0f172a02;
+  overflow: hidden;
+}
+.inventory-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 21px 21px 17px;
+}
+h2 {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: -0.2px;
+}
+.inventory-title h2 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.count-badge {
+  display: inline-flex;
+  padding: 2px 6px;
+  font-size: 9px;
+  line-height: 1.4;
+  font-weight: 500;
+  color: #64748b;
+  background: #f1f5f9;
+  border: 1px solid #e8edf3;
+  border-radius: 5px;
+  vertical-align: middle;
+  margin-left: 3px;
+}
+.inventory-title p,
+.panel-heading p {
+  font-size: 9px;
+  color: #94a3b8;
+  margin-top: 5px;
+}
+.updated {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 8px;
+  color: #94a3b8;
+}
+.updated .small-dot {
+  color: #34b48a;
+  width: 4px;
+  height: 4px;
+}
+.inventory-tabs {
+  display: flex;
+  gap: 24px;
+  padding: 0 21px;
+  border-bottom: 1px solid var(--color-line);
+}
+.inventory-tabs button {
+  font-size: 10px;
+  color: #7a879a;
+  padding: 11px 0 14px;
+  border-bottom: 2px solid transparent;
+  display: inline-flex;
+  gap: 5px;
+  align-items: center;
+  margin-bottom: -1px;
+}
+.inventory-tabs button.selected {
+  border-color: #059669;
+  color: #059669;
+  font-weight: 550;
+}
+.inventory-tabs button > span {
+  font-size: 8px;
+  background: #ecfdf5;
+  color: #059669;
+  border-radius: 4px;
+  padding: 1px 5px;
+  margin-left: 3px;
+}
+.table-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 17px 20px;
+}
+.search-input {
+  display: flex;
+  align-items: center;
+  border: 1px solid #e2e8f0;
+  border-radius: 7px;
+  height: 36px;
+  padding: 0 10px;
+  gap: 8px;
+  color: #94a3b8;
+  flex: 1;
+}
+.search-input:focus-within {
+  border-color: #059669;
+  box-shadow: 0 0 0 2px #0596690d;
+}
+.search-input input {
+  min-width: 0;
+  flex: 1;
+  font-size: 9px;
+  height: 100%;
+  color: #334155;
+  outline: none;
+  box-shadow: none;
+  background: transparent;
+}
+.search-input input::placeholder {
+  color: #94a3b8;
+}
+.search-input kbd {
+  border: 1px solid #e8edf3;
+  background: #f8fafc;
+  border-radius: 4px;
+  font-size: 8px;
+  padding: 1px 4px;
+  font-family: inherit;
+  color: #b1bbca;
+  white-space: nowrap;
+}
+.filter-select {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  border: 1px solid var(--color-line);
+  border-radius: 7px;
+  height: 36px;
+  padding-left: 11px;
+  color: #64748b;
+}
+.filter-select select {
+  height: 100%;
+  font-size: 9px;
+  color: #475569;
+  min-width: 105px;
+  padding-right: 29px;
+}
+.table-scroll {
+  overflow-x: auto;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  white-space: nowrap;
+}
+thead {
+  background: #f8fafc;
+  border-block: 1px solid #eaf0f5;
+}
+th {
+  font-size: 8px;
+  font-weight: 550;
+  color: #8390a3;
+  padding: 12px 10px;
+}
+th:nth-child(2) {
+  width: 30%;
+}
+th:nth-child(3) {
+  width: 18%;
+}
+th:nth-child(4) {
+  width: 13%;
+}
+th:nth-child(5) {
+  width: 23%;
+}
+.sort-mark {
+  color: #adb8c8;
+  margin-left: 5px;
+}
+.check-cell {
+  width: 42px;
+  padding-left: 20px;
+  padding-right: 9px;
+}
+.check-cell input {
+  vertical-align: middle;
+  border-color: #dce3eb;
+  width: 12px;
+  height: 12px;
+}
+tbody tr {
+  border-bottom: 1px solid #eef2f6;
+}
+tbody tr:last-child {
+  border-bottom: none;
+}
+tbody tr:hover {
+  background: #fbfdfd;
+}
+td {
+  padding: 17px 10px;
+  height: 88px;
+}
+.drug-details {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.drug-icon {
+  width: 35px;
+  height: 38px;
+  border: 1px solid #00000003;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.drug-name {
+  font-size: 10px;
+  font-weight: 600;
+  color: #334155;
+  text-align: left;
+}
+.drug-name:hover {
+  color: #059669;
+}
+.drug-name > span {
+  font-size: 8px;
+  font-weight: 400;
+  color: #8390a3;
+  margin-left: 6px;
+}
+.generic-name {
+  color: #8591a3;
+  font-size: 8px;
+  margin-top: 3px;
+}
+.barcode {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 8px;
+  letter-spacing: 0.1px;
+  color: #a3afbf;
+  margin-top: 5px;
+}
+.pack-label {
+  color: #526075;
+  font-size: 8.5px;
+}
+.pack-label > span {
+  color: #a3afbf;
+  margin: 0 2px;
+}
+.cell-sub {
+  font-size: 7.5px;
+  display: block;
+  color: #a3afbf;
+  margin-top: 5px;
+}
+.stock-number {
+  color: #334155;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 12px;
+  font-weight: 600;
+}
+.stock-number.amber-text {
+  color: #c58b25;
+}
+.stock-number > span {
+  display: inline-block;
+  font-family: var(--font-sans);
+  font-size: 8px;
+  font-weight: 400;
+  color: #94a3b8;
+  margin-left: 5px;
+}
+.stock-status {
+  color: #6e9d8f;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 7px;
+  margin-top: 6px;
+}
+.stock-status .small-dot {
+  width: 4px;
+  height: 4px;
+}
+.stock-status.amber-text {
+  color: #c58b25;
+}
+.batch-line {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.batch-code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  color: #64748b;
+  font-size: 8px;
+  padding: 3px 5px;
+  background: #f8fafc;
+  border: 1px solid #e9eef4;
+  border-radius: 4px;
+  line-height: 1;
+}
+.batch-count {
+  font-size: 7px;
+  color: #94a3b8;
+  background: #f1f5f9;
+  border-radius: 4px;
+  padding: 1px 4px;
+}
+.expiry-line {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 7px;
+  font-size: 7.5px;
+  color: #94a3b8;
+}
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  font-size: 7px;
+  font-weight: 500;
+  white-space: nowrap;
+  border-radius: 30px;
+  padding: 2px 6px;
+  line-height: 1.5;
+}
+.badge-green {
+  background: #ecfdf5;
+  color: #059669;
+}
+.badge-amber {
+  background: #fff6df;
+  color: #c58b25;
+}
+.badge-rose {
+  background: #fff0f3;
+  color: #e11d48;
+}
+.badge-sky {
+  background: #eaf7ff;
+  color: #0284c7;
+}
+.badge-slate {
+  background: #f1f5f9;
+  color: #64748b;
+}
+.tag-stack {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+  flex-wrap: wrap;
+  max-width: 104px;
+}
+.tax-tag {
+  font-size: 7px;
+  border: 1px solid #e8edf3;
+  border-radius: 4px;
+  color: #7a879a;
+  padding: 2px 5px;
+  white-space: nowrap;
+}
+.rx-tag {
+  font-size: 7px;
+  font-weight: 600;
+  color: #8f75bb;
+  background: #f5f2fb;
+  border-radius: 4px;
+  padding: 2px 5px;
+}
+.tag-stack .badge-sky {
+  margin-top: 3px;
+}
+.row-more {
+  width: 22px;
+  margin-right: 5px;
+  color: #94a3b8;
+}
+.table-footer {
+  padding: 13px 20px;
+.table-footer {
+  padding: 13px 20px;
+  border-top: 1px solid var(--color-line);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #94a3b8;
+  font-size: 8px;
+}
+.table-footer strong {
+  color: #64748b;
+  font-weight: 500;
+}
+.footer-divider {
+  color: #d5deea;
+  margin: 0 7px;
+}
+.pagination {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+}
+.pagination button {
+  width: 26px;
+  height: 26px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 9px;
+  color: #64748b;
+  border-radius: 5px;
+}
+.pagination button.current {
+  color: #059669;
+  background: #ecfdf5;
+  border: 1px solid #c9eddf;
+}
+.rotate-right {
+  transform: rotate(90deg);
+}
+.rotate-left {
+  transform: rotate(-90deg);
+}
+.inventory-note {
+  margin-top: 16px;
+  display: flex;
+  gap: 6px;
+  color: #94a3b8;
+  align-items: center;
+  font-size: 8px;
+}
+.inventory-note strong {
+  font-weight: 500;
+  color: #7c8ba1;
+}
+.note-right {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  white-space: nowrap;
+}
+.note-right .small-dot {
+  color: #059669;
+  width: 4px;
+  height: 4px;
+}
+.page-footer {
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid #e2e8f0;
+  color: #a0adbe;
+  font-size: 8px;
+  margin-top: 39px;
+  padding: 18px 0;
+}
+.page-footer > span:last-child {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.kenya-mark {
+  width: 12px;
+  height: 8px;
+  border-radius: 1px;
+  background: linear-gradient(
+    #334155 30%,
+    white 30%,
+    white 37%,
+    #d05b61 37%,
+    #d05b61 63%,
+    white 63%,
+    white 70%,
+    #5b9b77 70%
+  );
+  opacity: 0.75;
+}
+.empty-state {
+  padding: 45px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 12px;
+  color: #94a3b8;
+}
+.empty-state strong {
+  color: #475569;
+}
+.text-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #059669;
+  font-size: 9px;
+  font-weight: 550;
+}
+.text-button:hover {
+  color: #047857;
+}
+.drug-dialog {
+  padding: 0;
+  margin: auto;
+  width: 700px;
+  max-width: calc(100vw - 32px);
+  max-height: 92vh;
+  border: 1px solid var(--color-line);
+  border-radius: 14px;
+  box-shadow: 0 30px 100px #0f172a30;
+  background: white;
+  color: #0f172a;
+  overflow-y: auto;
+}
+.drug-dialog::backdrop {
+  background: #0f172a75;
+  backdrop-filter: blur(3px);
+}
+.modal-header {
+  display: flex;
+  gap: 14px;
+  padding: 25px 27px 22px;
+  border-bottom: 1px solid var(--color-line);
+  align-items: center;
+}
+.modal-icon {
+  width: 46px;
+  height: 46px;
+  border-radius: 11px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.modal-header .eyebrow {
+  font-size: 7px;
+}
+.modal-header h2 {
+  font-size: 19px;
+  letter-spacing: -0.5px;
+}
+.modal-header p {
+  color: #94a3b8;
+  font-size: 10px;
+  margin-top: 5px;
+}
+.modal-header > button {
+  margin-left: auto;
+  align-self: flex-start;
+}
+.modal-body {
+  padding: 23px 27px;
+}
+.form-section-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+.form-section-label > span {
+  font-size: 8px;
+  padding: 3px 5px;
+  color: #059669;
+  background: #ecfdf5;
+  border-radius: 4px;
+}
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 25px;
+}
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  color: #64748b;
+  font-size: 10px;
+}
+.field input,
+.field select {
+  border: 1px solid #dce3eb;
+  border-radius: 7px;
+  height: 37px;
+  padding: 0 10px;
+  color: #334155;
+  width: 100%;
+  font-size: 11px;
+  background-color: #fff;
+}
+.field input::placeholder {
+  color: #b1bdcc;
+}
+.field select {
+  padding-right: 25px;
+}
+.four-cols {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+.checkbox-options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+.checkbox-options label {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  border: 1px solid var(--color-line);
+  border-radius: 8px;
+  padding: 13px;
+  cursor: pointer;
+}
+.checkbox-options strong {
+  display: block;
+  font-size: 10px;
+  font-weight: 500;
+  color: #475569;
+}
+.checkbox-options small {
+  display: block;
+  color: #94a3b8;
+  font-size: 8px;
+  margin-top: 5px;
+}
+.checkbox-options svg {
+  margin-left: auto;
+  color: #0284c7;
+}
+.session-note {
+  color: #94a3b8;
+  font-size: 9px;
+  margin-top: 15px;
+}
+.modal-footer {
+  border-top: 1px solid var(--color-line);
+  padding: 17px 27px;
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  background: #fbfcfd;
+}
+.modal-footer > span {
+  font-size: 9px;
+  color: #94a3b8;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-right: auto;
+}
+.modal-footer > span svg {
+  color: #059669;
+}
+.toast {
+  position: fixed;
+  bottom: 25px;
+  left: calc(50% + 118px);
+  transform: translateX(-50%);
+  background: white;
+  border: 1px solid #d1e6dd;
+  border-radius: 10px;
+  box-shadow: 0 8px 35px #0f172a20;
+  padding: 11px 13px;
+  display: flex;
+  gap: 11px;
+  align-items: center;
+  z-index: 80;
+  max-width: calc(100vw - 32px);
+  font-size: 11px;
+  color: #475569;
+}
+.toast-check {
+  color: #059669;
+  background: #ecfdf5;
+  padding: 5px;
+  border-radius: 50%;
+}
+.detail-backdrop {
+  position: fixed;
+  inset: 0;
+  background: #0f172a70;
+  backdrop-filter: blur(3px);
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+.detail-card {
+  padding: 27px;
+  background: white;
+  width: 420px;
+  max-height: 90vh;
+  overflow-y: auto;
+  border-radius: 13px;
+  box-shadow: 0 20px 60px #0f172a30;
+}
+.detail-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+.detail-card h2 {
+  font-size: 25px;
+  letter-spacing: -0.8px;
+}
+.detail-card > p {
+  color: #94a3b8;
+  font-size: 11px;
+  margin-top: 6px;
+}
+.detail-card dl {
+  margin: 22px 0;
+}
+.detail-card dl > div {
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid #f1f5f9;
+  font-size: 10px;
+}
+.detail-card dt {
+  color: #94a3b8;
+}
+.detail-card dd {
+  color: #475569;
+  font-family: ui-monospace, monospace;
+  text-align: right;
+}
+.detail-card > button {
+  width: 100%;
+}
+.overview-context {
+  margin: -7px 0 20px;
+  color: #64748b;
+  font-size: 9px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.overview-context .small-dot {
+  color: #059669;
+  width: 5px;
+  height: 5px;
+}
+.overview-context > span:nth-child(2) {
+  margin-left: auto;
+}
+.overview-stats .stat-value {
+  font-size: clamp(18px, 1.9vw, 29px);
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  letter-spacing: -1.2px;
+  margin-top: 13px;
+  margin-bottom: 18px;
+}
+.overview-stats .stat-foot {
+  font-size: 8px;
+  gap: 5px;
+}
+.period-control {
+  border: 1px solid #dce3eb;
+  display: flex;
+  align-items: center;
+  background: white;
+  height: 36px;
+  padding-left: 10px;
+  border-radius: 7px;
+  gap: 7px;
+  color: #64748b;
+}
+.period-control select {
+  font-size: 10px;
+  height: 100%;
+}
+.charts-grid {
+  display: grid;
+  grid-template-columns: 1.65fr 1fr;
+  gap: 20px;
+  margin-top: 24px;
+}
+.panel-heading {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 21px;
+  align-items: center;
+}
+.chart-legend {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background: #059669;
+}
+.sales-chart {
+  display: flex;
+  height: 235px;
+  padding: 20px 27px 28px 21px;
+}
+.chart-y {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  font-family: ui-monospace, monospace;
+  font-size: 8px;
+  color: #94a3b8;
+  width: 36px;
+  padding-bottom: 0;
+}
+.chart-bars {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-around;
+  flex: 1;
+  gap: 24px;
+  background: repeating-linear-gradient(
+    to top,
+    #eaf0f5 0,
+    #eaf0f5 1px,
+    transparent 1px,
+    transparent 25%
+  );
+  padding: 0 12px;
+}
+.bar-column {
+  height: 100%;
+  width: 21%;
+  max-width: 85px;
+  display: flex;
+  justify-content: flex-end;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+}
+.chart-bar {
+  width: 72%;
+  background: #059669;
+  border-radius: 5px 5px 0 0;
+  position: relative;
+  box-shadow: inset 0 1px 0 #ffffff33;
+}
+.chart-bar:after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 40%;
+  background: linear-gradient(#ffffff0d, transparent);
+  border-radius: 5px 5px 0 0;
+}
+.bar-column:nth-child(2) .chart-bar {
+  background: #34b38e;
+}
+.bar-column:nth-child(3) .chart-bar {
+  background: #77cdb0;
+}
+.bar-column:nth-child(4) .chart-bar {
+  background: #afe3d0;
+}
+.bar-height-80 {
+  height: 80%;
+}
+.bar-height-63 {
+  height: 63%;
+}
+.bar-height-48 {
+  height: 48%;
+}
+.bar-height-35 {
+  height: 35%;
+}
+.bar-amount {
+  font-family: ui-monospace, monospace;
+  color: #64748b;
+  font-size: 8px;
+  margin-bottom: 7px;
+}
+.bar-label {
+  position: absolute;
+  bottom: -22px;
+  white-space: nowrap;
+  font-size: 8px;
+  color: #7a879a;
+}
+.chart-foot {
+  padding: 18px 21px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 8px;
+  color: #94a3b8;
+  border-top: 1px solid #f1f5f9;
+  margin-top: 17px;
+}
+.chart-foot > span:first-child {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+.chart-foot svg {
+  color: #059669;
+}
+.payment-panel .panel-heading > svg {
+  color: #94a3b8;
+}
+.donut {
+  margin: 6px auto 22px;
+  height: 166px;
+  width: 166px;
+  border-radius: 50%;
+  background: conic-gradient(#059669 0 46.2%, #a7e6cf 46.2% 68.4%, #e2e8f0 68.4% 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform: rotate(-90deg);
+}
+.donut > div {
+  width: 128px;
+  height: 128px;
+  background: white;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transform: rotate(90deg);
+}
+.donut span {
+  color: #94a3b8;
+  font-size: 8px;
+}
+@media (min-width: 1550px) {
+  main {
+    padding: 32px 43px 0;
+  }
+  .topbar {
+    padding-inline: 43px;
+  }
+  td {
+    height: 97px;
+  }
+  .stat-card {
+    padding: 23px;
+  }
+  .stat-value {
+    margin-block: 11px 17px;
+  }
+  .expiry-banner {
+    padding-block: 17px;
+  }
+  .inventory-title {
+    padding-block: 24px 21px;
+  }
+  .page-heading {
+    margin-bottom: 31px;
+  }
+  .page-heading p {
+    font-size: 12px;
+  }
+  .drug-name {
+    font-size: 12px;
+  }
+  .generic-name,
+  .pack-label {
+    font-size: 10px;
+  }
+  .barcode {
+    font-size: 9px;
+  }
+  .stat-top {
+    font-size: 12px;
+  }
+  .stat-foot {
+    font-size: 10px;
+  }
+  .stat-value {
+    font-size: 33px;
+  }
+  .stat-icon {
+    width: 38px;
+    height: 38px;
+  }
+  .expiry-banner strong {
+    font-size: 12px;
+  }
+  .expiry-banner p {
+    font-size: 10px;
+  }
+  .expiry-banner button {
+    font-size: 11px;
+  }
+  .button {
+    font-size: 12px;
+    min-height: 39px;
+  }
+  .badge {
+    font-size: 8px;
+  }
+  .expiry-line {
+    font-size: 9px;
+  }
+  .batch-code {
+    font-size: 10px;
+  }
+  .inventory-title h2 {
+    font-size: 15px;
+  }
+  .inventory-title p {
+    font-size: 11px;
+  }
+  .search-input input {
+    font-size: 11px;
+  }
+  .inventory-tabs button {
+    font-size: 11px;
+  }
+  th {
+    font-size: 10px;
+  }
+  .filter-select select {
+    font-size: 11px;
+  }
+}
+@media (max-width: 1200px) {
+  .sidebar {
+    width: 216px;
+    padding-inline: 11px;
+  }
+  .main-shell {
+    margin-left: 216px;
+  }
+  main {
+    padding-inline: 24px;
+  }
+  .topbar {
+    padding-inline: 24px;
+  }
+  .header-right {
+    gap: 13px;
+  }
+  .page-heading p {
+    max-width: 390px;
+    line-height: 1.7;
+  }
+  .stats-grid {
+    gap: 12px;
+  }
+  .stat-card {
+    padding: 14px;
+  }
+  .stat-top {
+    font-size: 9px;
+  }
+  .stat-foot {
+    font-size: 7px;
+    gap: 4px;
+  }
+  .stat-icon {
+    width: 27px;
+    height: 27px;
+  }
+  .stat-value {
+    font-size: 27px;
+  }
+  .drug-name > span {
+    display: block;
+    margin: 3px 0 0;
+  }
+  .drug-details {
+    gap: 8px;
+  }
+  .drug-icon {
+    width: 29px;
+    height: 34px;
+  }
+  .expiry-line {
+    gap: 4px;
+  }
+  .table-scroll table {
+    min-width: 860px;
+  }
+  .toast {
+    left: calc(50% + 108px);
+  }
+  .charts-grid {
+    grid-template-columns: 1.5fr 1fr;
+    gap: 15px;
+  }
+  .overview-bottom {
+    grid-template-columns: 1fr;
+  }
+  .overview-bottom .panel-heading h2 {
+    font-size: 13px;
+  }
+  .activity-feed > div {
+    padding-block: 18px;
+  }
+  .chart-bars {
+    gap: 12px;
+  }
+  .panel-heading h2 {
+    font-size: 11px;
+  }
+  .panel-heading {
+    padding: 18px;
+  }
+  .overview-stats .stat-foot {
+    flex-wrap: wrap;
+  }
+  .overview-stats .stat-value {
+    font-size: 20px;
+  }
+  .overview-stats .stat-top {
+    font-size: 9px;
+  }
+  .sidebar-bottom {
+    padding-top: 25px;
+  }
+  .support-card {
+    margin-bottom: 13px;
+  }
+}
+@media (max-height: 850px) and (min-width: 901px) {
+@media (max-width: 1000px) {
+  .sync-status {
+    font-size: 8px;
+    padding: 5px 7px;
+  }
+  .role-select {
+    gap: 4px;
+  }
+  .role-select select {
+    font-size: 10px;
+    padding-right: 23px;
+    background-position: right 3px center;
+  }
+  .header-right {
+    gap: 10px;
+  }
+  .header-divider {
+    display: none;
+  }
+  .branch-control select {
+    font-size: 10px;
+  }
+  .branch-icon {
+    display: none;
+  }
+  .heading-actions {
+    gap: 6px;
+  }
+  .heading-actions .button {
+    font-size: 9px;
+    padding-inline: 10px;
+  }
+  .page-heading h1 {
+    font-size: 25px;
+  }
+  .page-heading p {
+    font-size: 9px;
+    max-width: 330px;
+  }
+  .stats-grid {
+    gap: 10px;
+  }
+  .stat-card {
+    padding: 12px;
+  }
+  .stat-top {
+    font-size: 8px;
+  }
+  .stat-foot {
+    font-size: 6.5px;
+  }
+  .expiry-banner {
+    gap: 9px;
+    padding: 12px;
+  }
+  .expiry-banner strong {
+    font-size: 9px;
+  }
+  .expiry-banner p {
+    font-size: 
+
+[truncated: omitted lines 1504-1944 (7169 bytes, bytes 25565-32733)]
+
+s-grid {
+    gap: 17px;
+    margin-top: 18px;
+  }
+  .panel-heading {
+    padding: 17px 15px;
+  }
+  .panel-heading h2 {
+    font-size: 11px;
+  }
+  .panel-heading p {
+    font-size: 8px;
+  }
+  .sales-chart {
+    height: 230px;
+    padding-inline: 15px;
+  }
+  .bar-amount {
+    font-size: 7px;
+  }
+  .bar-label {
+    font-size: 7px;
+  }
+  .chart-bars {
+    gap: 12px;
+    padding: 0 6px;
+  }
+  .chart-foot {
+    padding-inline: 15px;
+    font-size: 7px;
+  }
+  .donut {
+    width: 135px;
+    height: 135px;
+    margin-bottom: 20px;
+  }
+  .donut > div {
+    width: 103px;
+    height: 103px;
+  }
+  .donut strong {
+    font-size: 23px;
+  }
+  .payment-legend {
+    padding-right: 20px;
+  }
+  .payment-legend > div {
+    font-size: 8px;
+  }
+  .payment-legend strong {
+    font-size: 9px;
+  }
+  .overview-bottom {
+    margin-top: 17px;
+    gap: 17px;
+  }
+  .overview-bottom .panel-heading {
+    padding: 17px 15px;
+  }
+  .overview-bottom .panel-heading h2 {
+    font-size: 10px;
+  }
+  .overview-bottom .panel-heading .text-button {
+    font-size: 8px;
+    flex-shrink: 0;
+  }
+  .mini-table {
+    padding-inline: 15px;
+  }
+  .mini-table > div {
+    gap: 7px;
+    grid-template-columns: 1.1fr 1fr 0.9fr;
+  }
+  .mini-table strong {
+    font-size: 8px;
+  }
+  .mini-table > div > span:nth-child(2) {
+    font-size: 7px;
+  }
+  .activity-feed {
+    padding-inline: 15px;
+  }
+  .operation-record {
+    padding: 17px 14px;
+    gap: 9px;
+  }
+  .operation-record strong {
+    font-size: 10px;
+  }
+  .record-title {
+    font-size: 11px;
+  }
+  .operations-toolbar {
+    padding-inline: 14px;
+    gap: 9px;
+  }
+  .record-details {
+    padding: 17px 14px;
+  }
+  .operation-record p {
+    font-size: 8px;
+    line-height: 1.6;
+  }
+  .operation-record > .badge {
+    font-size: 7px;
+    padding: 3px 6px;
+  }
+  .operation-footer {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 17px 14px;
+  }
+  .operation-footer > span {
+    font-size: 8px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+import { useEffect, useRef, useState, type FormEvent, type ReactNode } from "react";
+
+type IconName =
+  | "grid"
+  | "shop"
+  | "pill"
+  | "clock"
+  | "file"
+  | "snow"
+  | "return"
+  | "receipt"
+  | "wallet"
+  | "wifi"
+  | "audit"
+  | "chevron"
+  | "search"
+  | "plus"
+  | "bell"
+  | "help"
+  | "arrow"
+  | "download"
+  | "close"
+  | "box"
+  | "warning"
+  | "check"
+  | "dots"
+  | "logout"
+  | "filter"
+  | "menu"
+  | "trend";
+function Icon({
+  name,
+  size = 20,
+  className = "",
+}: {
+  name: IconName;
+  size?: number;
+  className?: string;
+}) {
+  const paths: Record<IconName, ReactNode> = {
+    grid: (
+      <>
+        <rect x="3" y="3" width="7" height="7" rx="1.5" />
+        <rect x="14" y="3" width="7" height="7" rx="1.5" />
+        <rect x="3" y="14" width="7" height="7" rx="1.5" />
+        <rect x="14" y="14" width="7" height="7" rx="1.5" />
+      </>
+    ),
+    shop: (
+      <>
+        <path d="m3 9 2-6h14l2 6M4 13v8h16v-8M9 21v-7h6v7M3 9v2a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0V9Z" />
+      </>
+    ),
+    pill: (
+      <>
+        <path d="m9 15 6-6M4.5 19.5a5 5 0 0 1 0-7L12.5 4.5a5 5 0 0 1 7 7l-8 8a5 5 0 0 1-7 0Z" />
+      </>
+    ),
+    clock: (
+      <>
+];
+const navItems: { label: string; icon: IconName; count?: string }[] = [
+  { label: "Drugs & Batches", icon: "pill" },
+  { label: "Expiry Watchlist", icon: "clock", count: "12" },
+  { label: "Prescriptions & Controlled Drugs", icon: "file" },
+  { label: "Cold-Chain Logs", icon: "snow" },
+  { label: "Supplier Returns & Recalls", icon: "return" },
+  { label: "KRA eTIMS & Claims", icon: "receipt" },
+];
+const workspacePages = [
+  "Overview",
+  "Retail POS",
+  ...navItems.map((item) => item.label),
+  "M-Pesa & Shifts",
+  "Offline Terminals",
+  "Audit Logs",
+  "Sales Reports",
+  "Help Center",
+  "My Profile",
+];
+function pageFromUrl() {
+  const requested = new URLSearchParams(window.location.search).get("view");
+  const aliases: Record<string, string> = {
+    "Prescriptions & Rx": "Prescriptions & Controlled Drugs",
+    "Supplier Returns": "Supplier Returns & Recalls",
+  };
+  const page = requested ? aliases[requested] || requested : "";
+  return workspacePages.includes(page) ? page : "Drugs & Batches";
+}
+function Badge({ children, tone = "green" }: { children: ReactNode; tone?: string }) {
+  return <span className={`badge badge-${tone}`}>{children}</span>;
+}
+function StatCard({
+  label,
+  value,
+  icon,
+  tone,
+  children,
+  onClick,
+}: {
+  label: string;
+  value: string;
+  icon: IconName;
+  tone: string;
+  children: ReactNode;
+  onClick?: () => void;
+}) {
+  return (
+    <div className={`stat-card ${onClick ? "stat-card-action" : ""}`}>
+      {onClick && (
+        <button
+          className="stat-card-link"
+          aria-label={`View ${label.toLowerCase()}`}
+          onClick={onClick}
+        />
+      )}
+      <div className="stat-top">
+        <span>{label}</span>
+        <span className={`stat-icon ${tone}`}>
+          <Icon name={icon} size={19} />
+        </span>
+      </div>
+      <div className="stat-value">{value}</div>
+      <div className="stat-foot">{children}</div>
+    </div>
+  );
+}
+
+export default function App() {
+  const [page, setPage] = useState(pageFromUrl);
+  const [branch, setBranch] = useState("Nairobi CBD Chemist");
+  const [role, setRole] = useState("Super Admin");
+  const [drugs, setDrugs] = useState(initialDrugs);
+  const [query, setQuery] = useState("");
+  const [filter, setFilter] = useState("All stock");
+  const [tab, setTab] = useState("All drugs");
+  const [modal, setModal] = useState(false);
+  const [detail, setDetail] = useState<Drug | null>(null);
+  const [toast, setToast] = useState("");
+  const [mobileNav, setMobileNav] = useState(false);
+  const [noticeOpen, setNoticeOpen] = useState(false);
+  const [period, setPeriod] = useState("This month");
+  const dialogRef = useRef<HTMLDialogElement>(null);
+  const searchRef = useRef<HTMLInputElement>(null);
+  const overview = page === "Overview";
+  const inventory = ["Drugs & Batches", "Expiry Watchlist", "Cold-Chain Logs"].includes(page);
+  useEffect(() => {
+    function restoreView() {
+      setPage(pageFromUrl());
+      setMobileNav(false);
+      setNoticeOpen(false);
+      setModal(false);
+      setDetail(null);
+      setFilter("All stock");
+      setQuery("");
+      setTab("All drugs");
+    }
+    window.addEventListener("popstate", restoreView);
+    return () => window.removeEventListener("popstate", restoreView);
+  }, []);
+  useEffect(() => {
+    if (modal) dialogRef.current?.showModal();
+    else dialogRef.current?.close();
+  }, [modal]);
+  useEffect(() => {
+    if (!toast) return;
+    const t = setTimeout(() => setToast(""), 4500);
+    return () => clearTimeout(t);
+  }, [toast]);
+  useEffect(() => {
+    function handleShortcut(e: KeyboardEvent) {
+      if (e.key === "Escape") {
+        setMobileNav(false);
+        setNoticeOpen(false);
+      }
+      if (
+        (e.metaKey || e.ctrlKey) &&
+        e.key.toLowerCase() === "k" &&
+        searchRef.current &&
+        !modal &&
+        !detail
+      ) {
+        e.preventDefault();
+        searchRef.current.focus();
+      }
+      if (detail && e.key === "Escape") setDetail(null);
+      if (detail && e.key === "Tab") {
+        const buttons = document.querySelectorAll<HTMLButtonElement>(".detail-card button");
+        const first = buttons[0];
+        const last = buttons[buttons.length - 1];
+        if (e.shiftKey && document.activeElement === first) {
+          e.preventDefault();
+          last?.focus();
+        } else if (!e.shiftKey && document.activeElement === last) {
+          e.preventDefault();
+          first?.focus();
+        }
+      }
+    }
+    document.addEventListener("keydown", handleShortcut);
+    return () => document.removeEventListener("keydown", handleShortcut);
+  }, [modal, detail]);
+  function navigate(label: string) {
+    if (!workspacePages.includes(label)) return;
+    const url = new URL(window.location.href);
+    if (url.searchParams.get("view") !== label) {
+      url.searchParams.set("view", label);
+      window.history.pushState(null, "", url);
+    }
+    setPage(label);
+    setMobileNav(false);
+    setNoticeOpen(false);
+    setModal(false);
+    setDetail(null);
+    setFilter("All stock");
+    setQuery("");
+    setTab("All drugs");
+  }
+  const visible = drugs.filter((d) => {
+    const search = `${d.brand} ${d.generic} ${d.barcode} ${d.batch}`
+      .toLowerCase()
+      .includes(query.toLowerCase());
+    return (
+      search &&
+      (filter !== "Low stock" || d.stock < d.reorder) &&
+      (filter !== "Expiring / expired batches" || d.status !== "Healthy") &&
+      (tab !== "Prescription only" || d.rx) &&
+      (tab !== "Cold-chain" || d.cold) &&
+      (page !== "Expiry Watchlist" || d.status !== "Healthy") &&
+      (page !== "Cold-Chain Logs" || d.cold)
+    );
+31:function Icon({
+169:      className={className}
+170:      aria-hidden="true"
+350:function pageFromUrl() {
+359:function Badge({ children, tone = "green" }: { children: ReactNode; tone?: string }) {
+360:  return <span className={`badge badge-${tone}`}>{children}</span>;
+362:function StatCard({
+378:    <div className={`stat-card ${onClick ? "stat-card-action" : ""}`}>
+381:          className="stat-card-link"
+382:          aria-label={`View ${label.toLowerCase()}`}
+386:      <div className="stat-top">
+388:        <span className={`stat-icon ${tone}`}>
+392:      <div className="stat-value">{value}</div>
+393:      <div className="stat-foot">{children}</div>
+398:export default function App() {
+417:    function restoreView() {
+440:    function handleShortcut(e: KeyboardEvent) {
+472:  function navigate(label: string) {
+502:  function addDrug(e: FormEvent<HTMLFormElement>) {
+543:  function exportInventory() {
+562:    <div className="app-shell">
+563:      {mobileNav && <div className="sidebar-scrim" onClick={() => setMobileNav(false)} />}
+564:      <aside className={`sidebar ${mobileNav ? "is-open" : ""}`}>
+566:          className="brand"
+573:          <span className="brand-mark">
+580:            duka<span className="brand-dot">.</span>
+584:        <div className="workspace-label">
+587:        <nav id="sidebar-navigation" aria-label="Main navigation">
+589:            className={`nav-item ${overview ? "active" : ""}`}
+590:            aria-current={overview ? "page" : undefined}
+597:            className={`nav-item ${page === "Retail POS" ? "active" : ""}`}
+598:            aria-current={page === "Retail POS" ? "page" : undefined}
+603:            <Icon name="arrow" size={15} className="nav-end" />
+605:          <div className="nav-group-label">
+606:            PHARMACY <span className="small-dot" />
+611:              className={`nav-item ${page === item.label ? "active" : ""}`}
+612:              aria-current={page === item.label ? "page" : undefined}
+617:              {item.count && <span className="nav-count">{item.count}</span>}
+620:          <div className="nav-divider" />
+630:              className={`nav-item ${page === item.label ? "active" : ""}`}
+631:              aria-current={page === item.label ? "page" : undefined}
+636:              {item.label === "Offline Terminals" && <span className="terminal-dot" />}
+640:        <div className="sidebar-bottom">
+641:          <div className="support-card">
+642:            <span className="support-icon">
+648:              aria-current={page === "Help Center" ? "page" : undefined}
+655:            className="profile"
+656:            aria-current={page === "My Profile" ? "page" : undefined}
+659:            <span className="avatar">AK</span>
+666:          <div className="sidebar-version">
+667:            <span className="small-dot" /> All systems operational <span>v2.4.0</span>
+672:      <div className="main-shell">
+673:        <header className="topbar">
+675:            className="icon-button mobile-menu"
+676:            aria-label="Open navigation"
+677:            aria-expanded={mobileNav}
+678:            aria-controls="sidebar-navigation"
+683:          <div className="branch-control">
+684:            <span className="branch-icon">
+690:                aria-label="Current branch"
+703:          <div className="header-right">
+705:              className="sync-status"
+707:              aria-label="View terminal sync status"
+709:              <span className="small-dot" />
+710:              Online <span className="sync-dash">—</span> <span>0 Queued</span>
+712:            <span className="header-divider" />
+713:            <div className="role-select">
+714:              <span className="role-dot" />
+716:                aria-label="Switch role"
+724:            <div className="notifications-wrap">
+726:                className="icon-button notification-button"
+727:                aria-label="Notifications"
+728:                aria-expanded={noticeOpen}
+735:                <div className="notification-popover">
+738:                    <span className="small-dot" />
+742:                    <span className="small-dot" />
+746:                    className="text-button"
+758:              className="header-avatar"
+759:              aria-label="Open my profile"
+767:          <div className="breadcrumb">
+772:          <div className="page-heading">
+774:              <div className="eyebrow">
+790:            <div className="heading-actions">
+792:                <label className="period-control">
+797:                    aria-label="Reporting period"
+804:                <button className="button button-white" onClick={exportInventory}>
+809:                <button className="button button-white" onClick={() => navigate("Help Center")}>
+815:                className="button button-primary"
+827:              <section className="stats-grid" aria-label="Inventory statistics">
+835:                  <span className="positive">
+850:                  <span className="amber-text">Below reorder level</span>
+860:                  <span className="rose-text">8 expiring ≤ 30d</span>
+861:                  <span className="separator-dot">·</span>
+871:                  <span className="sky-text">2–8°C storage</span>
+872:                  <span className="mini-dot" />
+876:              <div className="expiry-banner">
+877:                <span className="banner-icon">
+890:              <section className="inventory-panel">
+891:                <div className="inventory-title">
+899:                      <span className="count-badge">
+905:                  <span className="updated">
+906:                    <span className="small-dot" />
+910:                <div className="inventory-tabs">
+913:                      className={tab === t ? "selected" : ""}
+924:                <div className="table-toolbar">
+925:                  <div className="search-input">
+929:                      aria-label="Search drug inventory"
+935:                      <button aria-label="Clear search" onClick={() => setQuery("")}>
+941:                  <label className="filter-select">
+944:                      aria-label="Filter inventory"
+954:                <div className="table-scroll">
+958:                        <th className="check-cell">
+960:                            type="checkbox"
+961:                            aria-label="Select all displayed drugs"
+973:                          Drug details <span className="sort-mark">↓</span>
+985:                          <td className="check-cell">
+987:                              className="row-check"
+988:                              type="checkbox"
+989:                              aria-label={`Select ${d.brand}`}
+993:                            <div className="drug-details">
+994:                              <span className={`drug-icon ${d.color}`}>
+1001:                                <button className="drug-name" onClick={() => setDetail(d)}>
+1005:                                <div className="generic-name">{d.generic}</div>
+1006:                                <div className="barcode">{d.barcode}</div>
+1011:                            <span className="pack-label">
+1014:                            <small className="cell-sub">
+1020:                              className={`stock-number ${d.stock < d.reorder ? "amber-text" : ""}`}
+1026:                              <span className="stock-status amber-text">
+1027:                                <span className="small-dot" />
+1031:                              <span className="stock-status">
+1032:                                <span className="small-dot" />
+1038:                            <div className="batch-line">
+1039:                              <span className="batch-code">{d.batch}</span>
+1040:                              <span className="batch-count">+{d.id === 1 ? 2 : 1}</span>
+1042:                            <div className="expiry-line">
+1058:                            <div className="tag-stack">
+1059:                              <span className="tax-tag">Tax {d.tax}</span>
+1060:                              {d.rx && <span className="rx-tag">Rx</span>}
+1071:                              className="icon-button row-more"
+1072:                              aria-label={`View ${d.brand} details`}
+1083:                    <div className="empty-state">
+1088:                        className="text-button"
+1100:                <div className="table-footer">
+1107:                    <span className="footer-divider">|</span> 1,248 in full inventory
+1109:                  <div className="pagination">
+1110:                    <button disabled aria-label="Previous page">
+1111:                      <Icon name="chevron" className="rotate-right" size={16} />
+1113:                    <button className="current" aria-current="page">
+1116:                    <button disabled aria-label="Next page">
+1117:                      <Icon name="chevron" className="rotate-left" size={16} />
+1122:              <div className="inventory-note">
+1125:                  Stock is tracked in base units. Batches are dispensed using <strong>FEFO</strong>{" "}
+1128:                <span className="note-right">
+1129:                  <span className="small-dot" /> eTIMS ready
+1136:          <footer className="page-footer">
+1139:              <span className="kenya-mark" />
+1140:              All amounts in KES <span>·</span> Africa/Nairobi (EAT)
+1145:      <dialog
+1147:        className="drug-dialog"
+1148:        aria-label="Add drug and initial batch"
+1155:          <div className="modal-header">
+1156:            <span className="modal-icon mint">
+1160:              <span className="eyebrow">GROW YOUR INVENTORY</span>
+1166:              className="icon-button"
+1167:              aria-label="Close modal"
+1173:          <div className="modal-body">
+1174:            <div className="form-section-label">
+1177:            <div className="form-grid">
+1181:              <label className="field">
+1183:                <select name="category" required>
+1193:            <div className="form-section-label">
+1196:            <div className="form-grid four-cols">
+1197:              <label className="field">
+1205:              <label className="field">
+1218:            <div className="form-section-label">
+1221:            <div className="form-grid">
+1226:                label="Buying price / pack (KES)"
+1234:                label="Selling price / base unit (KES)"
+1241:              <label className="field">
+1250:            <div className="checkbox-options">
+1252:                <input name="rx" type="checkbox" />
+1259:                <input name="cold" type="checkbox" />
+1267:            <p className="session-note">
+1271:          <div className="modal-footer">
+1275:            <button type="button" className="button button-white" onClick={() => setModal(false)}>
+1278:            <button className="button button-primary" type="submit">
+1286:        <div className="detail-backdrop" onClick={() => setDetail(null)}>
+1289:            aria-modal="true"
+1290:            aria-label={`${detail.brand} details`}
+1291:            className="detail-card"
+1294:            <div className="detail-header">
+1295:              <span className={`drug-icon ${detail.color}`}>
+1299:                className="icon-button"
+1300:                aria-label="Close drug details"
+1307:            <span className="eyebrow">DRUG & BATCH DETAILS</span>
+1321:                ["Prescription", detail.rx ? "Required" : "Not required"],
+1330:            <button className="button button-primary" onClick={() => setDetail(null)}>
+1337:        <div className="toast" role="status">
+1338:          <span className="toast-check">
+1343:            className="icon-button"
+1344:            aria-label="Dismiss notification"
+1355:function Field({
+1371:    <label className="field">
+1379:        required
+1385:function Overview({
+1396:    ? ["KES 684,250", "KES 192,840", "68.4%", "6"]
+1397:    : ["KES 2,845,600", "KES 784,250", "68.4%", "6"];
+1400:      <div className="overview-context">
+1401:        <span className="small-dot" />
+1406:      <section className="stats-grid overview-stats">
+1449:            <span className={i === 3 ? "amber-text" : "positive"}>{s.growth}</span>
+1454:      <div className="charts-grid">
+1455:        <section className="panel sales-panel">
+1456:          <div className="panel-heading">
+1461:            <span className="chart-legend">
+1462:              <span className="small-dot" />
+1466:          <div className="sales-chart">
+1467:            <div className="chart-y">
+1474:            <div className="chart-bars">
+1476:                <div className="bar-column" key={i}>
+1477:                  <span className="bar-amount">
+1482:                  <div className={`chart-bar bar-height-${v}`}>
+1485:                  <span className="bar-label">
+1492:          <div className="chart-foot">
+1497:            <span>KES</span>
+1500:        <section className="panel payment-panel">
+1501:          <div className="panel-heading">
+1508:          <div className="donut">
+1512:              <small>KES</small>
+1515:          <div className="payment-legend">
+1522:                <span className={`legend-dot ${c}`} />
+1530:      <div className="overview-bottom">
+1531:        <section className="panel">
+1532:          <div className="panel-heading">
+1535:                Unmatched M-Pesa transactions <span className="count-badge">3</span>
+1539:            <button className="text-button" onClick={() => onNavigate("M-Pesa & Shifts")}>
+1543:          <div className="mini-table">
+1544:            <div className="mini-table-head">
+1556:                  <strong className="mono">{code}</strong>
+1558:                    <span className="small-dot" />
+1563:                <strong className="mono">KES {amount}</strong>
+1568:        <section className="panel">
+1569:          <div className="panel-heading">
+1574:            <button className="text-button" onClick={() => onNavigate("Audit Logs")}>
+1578:          <div className="activity-feed">
+1580:              <span className="activity-icon rose">
+1585:                  Sale voided <Badge tone="rose">KES 1,250</Badge>
+1595:              <span className="activity-icon amber">
+1608:              <span className="activity-icon mint">
+1626:function Operations({
+1642:      ["UEF8K2Q9XA", "M-Pesa Till · KES 2,450", "Awaiting match"],
+1643:      ["UEF7H6P3NB", "STK Push · KES 1,800", "Awaiting match"],
+1647:      ["Sale voided", "Mary Wanjiku · Duplicate transaction · KES 1,250", "12 minutes ago"],
+1665:      ["INV-2026-1842", "KES 4,250 · Standard tax invoice", "Queued"],
+1666:      ["INV-2026-1843", "KES 1,800 · Zero-rated invoice", "Queued"],
+1667:      ["INV-2026-1841", "KES 2,450 · Zero-rated invoice", "Submitted"],
+1677:      ["Total revenue", "This month · All branches · KES 2,845,600", "+12.8%"],
+1678:      ["Gross profit", "This month · All branches · KES 784,250 · 27.6% margin", "+8.2%"],
+1679:      ["Nairobi CBD", "KES 1,042,400 · 36.6% of total branch sales", "Leading branch"],
+1680:      ["Westlands", "KES 814,200 · Monthly sales", "Current month"],
+1681:      ["Karen", "KES 596,000 · Monthly sales", "Current month"],
+1682:      ["Kilimani", "KES 393,000 · Monthly sales", "Current month"],
+1692:        "Use the expiry watchlist to inspect expired and near-expiry batches. Dispense using FEFO.",
+1714:      ["Regional preferences", "Currency: KES · Timezone: Africa/Nairobi (EAT)", "Kenya"],
+1728:    <section className="panel operations-panel">
+1729:      <div className="panel-heading">
+1750:      <div className="operations-toolbar">
+1751:        <label className="search-input">
+1754:            aria-label={`Search ${page.toLowerCase()}`}
+1760:            <button aria-label="Clear record search" onClick={() => setSearch("")}>
+1770:        <div className="operation-entry" key={title}>
+1771:          <div className="operation-record">
+1772:            <span className="operation-icon mint">
+1777:                className="record-title"
+1778:                aria-expanded={expanded === title}
+1779:                aria-controls={`record-detail-${index}`}
+1800:            <div className="record-details" id={`record-detail-${index}`}>
+1808:              <div className="record-actions">
+1811:                    className="button button-primary"
+1825:                  className="button button-white"
+1846:        <div className="empty-state">
+1850:          <button className="text-button" onClick={() => setSearch("")}>
+1855:      <div className="operation-footer">
+1856:        <button className="button button-white" onClick={() => onNavigate("Drugs & Batches")}>
+
+--- stderr ---
+
+
+Use `read` on the stdout/stderr paths above for the full output.

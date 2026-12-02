@@ -1,0 +1,10 @@
+{
+  "description": "Manage Kenyan retail and pharmacy operations with POS sales, drug inventory, batch expiry alerts, M-Pesa reconciliation, compliance tracking, and branch dashboards.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
